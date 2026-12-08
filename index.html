@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Asturia | Restaurante en Rivadavia y Salguero, CABA</title>
+<meta name="description" content="Asturia, cocina argentina tradicional y platos abundantes para compartir en Av. Rivadavia 3801, esquina Salguero. Consultas por WhatsApp.">
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Display&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{--verde:#173f35;--verde2:#0f2d26;--sidra:#d9a83f;--mantel:#f7f2e7;--vino:#7d2e2e;--tinta:#26221c;--gris:#625b50}
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth;scroll-padding-top:16px}
+  body{font-family:'Source Sans 3',system-ui,sans-serif;background:var(--mantel);color:var(--tinta);line-height:1.6;font-size:1.05rem}
+  h1,h2,h3{font-family:'Libre Caslon Display',Georgia,serif;font-weight:400;line-height:1.15}
+  h2{font-size:clamp(1.9rem,5vw,2.7rem);color:var(--verde);margin-bottom:24px}
+  .wrap{width:min(1040px,100% - 36px);margin:0 auto}
+  header{background:var(--verde2);color:var(--mantel);padding:16px 0;border-bottom:4px solid var(--sidra)}
+  header .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:6px 20px}
+  .marca{font-family:'Libre Caslon Display',Georgia,serif;font-size:2rem}
+  #estado{width:100%;font-size:.9rem;color:#f0d593}
+  .hero{background:var(--verde);color:var(--mantel);padding:60px 0 70px}
+  .hero .wrap{display:grid;grid-template-columns:1.4fr 1fr;gap:40px;align-items:center}
+  h1{font-size:clamp(2.4rem,7vw,4.4rem);margin-bottom:18px}
+  .hero p{max-width:34em;margin-bottom:26px}
+  .acciones{display:flex;flex-wrap:wrap;gap:12px}
+  .btn{display:inline-block;padding:13px 22px;border-radius:6px;font-weight:700;text-decoration:none;text-align:center;border:2px solid var(--sidra);color:inherit}
+  .btn.lleno{background:var(--sidra);color:var(--verde2)}
+  a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--vino);outline-offset:2px}
+  .esquina{display:grid;gap:14px;justify-items:center}
+  .chapa{background:#1b3a6b;color:#fff;border:3px solid #fff;border-radius:8px;box-shadow:0 8px 20px #0005;padding:14px 22px;font-family:'Libre Caslon Display',Georgia,serif;font-size:1.7rem;text-align:center;transform:rotate(-2deg)}
+  .chapa small{display:block;font-family:'Source Sans 3',sans-serif;font-size:.95rem}
+  .chapa+.chapa{transform:rotate(3deg)}
+  section{padding:62px 0}
+  .carta{display:grid;grid-template-columns:1fr 1fr;column-gap:48px}
+  .item{border-top:2px solid var(--verde);padding:20px 0 28px}
+  .item h3{font-size:1.5rem;color:var(--vino);margin-bottom:6px}
+  .confianza{background:#ece3cf}
+  .nota{display:flex;align-items:center;flex-wrap:wrap;gap:10px 18px;margin-bottom:28px}
+  .nota strong{font-family:'Libre Caslon Display',Georgia,serif;font-size:4rem;font-weight:400;color:var(--verde);line-height:1}
+  .resenas{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+  blockquote{background:#fffdf8;padding:22px;border-radius:4px;border-bottom:4px solid var(--sidra)}
+  .estrellas{color:#9a6b0a;letter-spacing:2px}
+  cite{display:block;margin-top:12px;color:var(--gris);font-style:normal;font-weight:600}
+  .consultas{max-width:560px}
+  .pedido-box h3{font-size:1.6rem;color:var(--verde);margin-bottom:6px}
+  .pedido-box input,.pedido-box select{font:inherit;background:#fff;color:var(--tinta)}
+  #btnLlamar{display:block;margin-top:14px;color:var(--verde);border-color:var(--verde)}
+  footer{background:var(--verde2);color:var(--mantel);padding:40px 0}
+  footer .wrap{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+  footer h3{font-size:1.4rem;color:var(--sidra);margin-bottom:8px}
+  footer a{color:var(--mantel)}
+  @media(max-width:760px){
+    .hero .wrap,.carta,.resenas,footer .wrap{grid-template-columns:1fr}
+    .hero{padding:42px 0 52px}
+    .acciones .btn{width:100%}
+    section{padding:46px 0}
+  }
+  @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <span class="marca">Asturia</span>
+    <span>Av. Rivadavia 3801, esquina Salguero</span>
+    <p id="estado">El horario en día feriado puede variar</p>
+  </div>
+</header>
+
+<main>
+  <div class="hero">
+    <div class="wrap">
+      <div>
+        <h1>La mesa de la esquina, para comer sin apuro</h1>
+        <p>Cocina argentina tradicional, porciones generosas para compartir y atención cercana en Rivadavia y Salguero.</p>
+        <div class="acciones">
+          <a class="btn lleno" href="#consultas">Consultar mi visita</a>
+          <a class="btn" id="btnMapa" target="_blank" rel="noopener">Cómo llegar</a>
+        </div>
+      </div>
+      <div class="esquina" aria-label="Esquina de Av. Rivadavia y Salguero">
+        <div class="chapa">Av. Rivadavia<small>3801</small></div>
+        <div class="chapa">Salguero<small>esquina</small></div>
+      </div>
+    </div>
+  </div>
+
+  <section>
+    <div class="wrap">
+      <h2>Qué vas a encontrar</h2>
+      <div class="carta" id="productos"></div>
+    </div>
+  </section>
+
+  <section class="confianza">
+    <div class="wrap">
+      <h2>Lo que dicen en el barrio</h2>
+      <div class="nota">
+        <strong>4.2 ★</strong>
+        <span>Casi 2.000 reseñas en Google Maps</span>
+      </div>
+      <div class="resenas" id="resenas"></div>
+    </div>
+  </section>
+
+  <section id="consultas">
+    <div class="wrap consultas">
+      <div class="pedido-box" style="padding: 20px; background: #fff; border-radius: 12px; box-shadow: 0 4px 12px rgba(0,0,0,0.05);">
+        <h3>¿Querés consultar o coordinar tu visita?</h3>
+        <p style="color: #666; font-size: 0.9rem; margin-bottom: 15px;">Escribinos directamente por WhatsApp para consultar carta, horarios o mesas.</p>
+
+        <div style="margin-bottom: 12px;">
+          <input type="text" id="nombreCliente" placeholder="Tu nombre" style="width: 100%; padding: 10px; border: 1px solid #ddd; border-radius: 8px;">
+        </div>
+
+        <div style="margin-bottom: 12px;">
+          <select id="productoInteres" style="width: 100%; padding: 10px; border: 1px solid #ddd; border-radius: 8px;">
+            <option value="Consulta sobre carta y platos para compartir">Consulta sobre carta y platos para compartir</option>
+            <option value="Consulta sobre horarios y feriados">Consulta sobre horarios y feriados</option>
+            <option value="Consulta sobre mesas o grupos">Consulta sobre mesas o grupos</option>
+            <option value="Consulta general">Consulta general</option>
+          </select>
+        </div>
+
+        <button onclick="enviarWhatsApp()" style="width: 100%; background: #25D366; color: white; border: none; padding: 12px; border-radius: 8px; font-weight: bold; cursor: pointer; font-size: 1rem;">
+          📲 Consultar por WhatsApp
+        </button>
+      </div>
+      <a id="btnLlamar" class="btn" href="tel:01127311434">📞 Llamar al 011 2731-1434</a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <h3>Asturia</h3>
+      <p>Av. Rivadavia 3801 (esquina Salguero), CABA</p>
+    </div>
+    <div>
+      <h3>Horarios</h3>
+      <p>De 8 a 24 h. En feriados puede variar: consultá antes de venir.</p>
+    </div>
+    <div>
+      <h3>Contacto</h3>
+      <p><a href="tel:01127311434">011 2731-1434</a><br>
+      <a id="linkWhatsApp" target="_blank" rel="noopener">WhatsApp</a><br>
+      <a id="linkMapa" target="_blank" rel="noopener">Ver en Google Maps</a></p>
+    </div>
+  </div>
+</footer>
+
+<script>
+const CONFIG = {
+  nombreLocal: "Asturia",
+  direccion: "Av. Rivadavia 3801 (esquina Salguero), CABA",
+  telefono: "5491127311434",
+  telefonoLlamar: "01127311434",
+  telefonoVisible: "011 2731-1434",
+  whatsapp: "5491127311434",
+  catalogoWhatsAppUrl: "https://wa.me/5491127311434",
+  horarios: {
+    texto: "Abierto · El horario en día feriado puede variar (consultar por WhatsApp o teléfono)",
+    apertura: 8.0,
+    cierre: 24.0,
+    avisoFeriado: true
+  },
+  mapsUrl: "https://www.google.com/maps/search/?api=1&query=Asturia+Av+Rivadavia+3801+Salguero+Buenos+Aires",
+  productos: [
+    { id: "compartir", nombre: "Platos Abundantes para Compartir", desc: "Cocina argentina tradicional con porciones generosas pensadas para disfrutar en mesa o en grupo." },
+    { id: "bienvenida", nombre: "Atención y Calidez de Esquina", desc: "Recibimiento clásico con copa de agua al sentarse y servicio cercano en pleno corazón porteño." },
+    { id: "cafeteria-salon", nombre: "Salón y Merienda / Carta", desc: "Un espacio versátil para almuerzos, encuentros o tardes con identidad de barrio y tradición." },
+    { id: "consultas", nombre: "Consultas y Reservas", desc: "Consultá disponibilidad, horarios en feriados o acercate a la caja para abonar cómodamente con tarjeta." }
+  ],
+  resenasReales: [
+    {
+      autor: "Comensal en Google Maps",
+      estrellas: "★★★★☆",
+      texto: "Las porciones son súper abundantes para compartir y te reciben con una copa de agua apenas te sentás."
+    },
+    {
+      autor: "Cliente Frecuente",
+      estrellas: "★★★★★",
+      texto: "Clásico restaurante de esquina en Rivadavia y Salguero. Muy buena atención y platos contundentes."
+    },
+    {
+      autor: "Visitante de la Zona",
+      estrellas: "★★★★☆",
+      texto: "Ideal para ir sin apuro y comer bien. Un dato útil: para pagar con tarjeta conviene acercarse a la caja."
+    }
+  ]
+};
+
+function enviarWhatsApp() {
+  const nombre = document.getElementById('nombreCliente').value || 'Cliente';
+  const motivo = document.getElementById('productoInteres').value;
+  const mensaje = `Hola! Soy ${nombre}. Vi la propuesta web de Asturia y quisiera consultar por: ${motivo}.`;
+  const url = `https://api.whatsapp.com/send?phone=${CONFIG.whatsapp}&text=` + encodeURIComponent(mensaje);
+  window.open(url, '_blank');
+}
+
+document.getElementById('btnLlamar').href = "tel:" + CONFIG.telefonoLlamar;
+document.getElementById('btnMapa').href = CONFIG.mapsUrl;
+document.getElementById('linkMapa').href = CONFIG.mapsUrl;
+document.getElementById('linkWhatsApp').href = CONFIG.catalogoWhatsAppUrl;
+
+document.getElementById('productos').innerHTML = CONFIG.productos.map(p =>
+  `<article class="item"><h3>${p.nombre}</h3><p>${p.desc}</p></article>`
+).join('');
+
+document.getElementById('resenas').innerHTML = CONFIG.resenasReales.map(r =>
+  `<blockquote><div class="estrellas" aria-label="${r.estrellas.split('★').length - 1} de 5 estrellas">${r.estrellas}</div><p>“${r.texto}”</p><cite>${r.autor}</cite></blockquote>`
+).join('');
+
+// Estado según la hora de Buenos Aires
+const hora = Number(new Intl.DateTimeFormat('en-GB', { hour: '2-digit', hourCycle: 'h23', timeZone: 'America/Argentina/Buenos_Aires' }).format(new Date()));
+const abierto = hora >= CONFIG.horarios.apertura && hora < CONFIG.horarios.cierre;
+document.getElementById('estado').textContent = abierto
+  ? CONFIG.horarios.texto
+  : CONFIG.horarios.texto.replace('Abierto', 'Cerrado ahora (abre a las 8 h)');
+</script>
+</body>
+</html>
